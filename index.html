@@ -15,17 +15,13 @@
         <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
-        <style>
-            body, h1, h2, h3, .subheading, .nav-link { font-family: "Saira Extra Condensed", "Noto Sans KR", sans-serif; }
-            p, li, .lead { font-family: "Muli", "Noto Sans KR", sans-serif; }
-        </style>
     </head>
     <body id="page-top">
         <!-- Navigation-->
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
             <a class="navbar-brand js-scroll-trigger" href="#page-top">
                 <span class="d-block d-lg-none">손찬희</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.png" alt="손찬희 프로필" /></span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.svg" alt="손찬희 프로필" /></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
@@ -43,17 +39,17 @@
         <div class="container-fluid p-0">
             <!-- About-->
             <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">손<span class="text-primary">찬희</span></h1>
-                    <div class="subheading mb-5">
-                        빅데이터·정보보호학과 · Cloud &amp; Security
-                    </div>
-                    <p class="lead mb-5">IT 직무 경험을 바탕으로 클라우드와 정보보호를 공부하고 있습니다. 배운 내용을 직접 구축해 보고, 그 과정과 결과를 이 포트폴리오에 기록합니다.</p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://github.com/scu-chanheeson" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-            </section>
+<div class="resume-section-content">
+<p class="eyebrow">Cloud &amp; Security · IT Operations</p>
+<h1 class="mb-3">손찬희</h1>
+<div class="subheading mb-4">빅데이터·정보보호학과 · 클라우드 엔지니어 지망</div>
+<p class="lead mb-4">약 7년간 IT Helpdesk, IT 자산관리, 계정·권한 거버넌스(IAM) 실무를 맡아 왔습니다. 지금은 그 운영 경험을 바탕으로 클라우드 엔지니어를 목표로 AWS와 정보보호를 공부하고, 배운 내용을 직접 구축해 이곳에 기록하고 있습니다.</p>
+<div class="contact">
+<a href="mailto:secureit@naver.com"><i class="fas fa-envelope"></i>secureit@naver.com</a>
+<a href="https://github.com/scu-chanheeson" target="_blank" rel="noopener"><i class="fab fa-github"></i>scu-chanheeson</a>
+</div>
+</div>
+</section>
             <hr class="m-0" />
             <!-- Experience-->
             <section class="resume-section" id="experience">
@@ -96,15 +92,12 @@
             <hr class="m-0" />
             <!-- Projects-->
             <section class="resume-section" id="projects">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Projects</h2>
-                    <div class="mb-5">
-                        <h3 class="mb-0">중소기업용 AWS 보안 이벤트 모니터링·알림 서비스</h3>
-                        <div class="subheading mb-3">진행 중 · AWS</div>
-                        <p>AWS 계정 활동을 CloudTrail로 기록하고, 보안그룹 전체 개방이나 S3 공개 전환 같은 위험한 설정 변경이 생기면 담당자에게 메일로 알려 주는 서비스입니다.</p>
-                    </div>
-                </div>
-            </section>
+<div class="resume-section-content">
+<h2 class="mb-5">Projects</h2>
+<div class="project-card"><div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start mb-1"><h3 class="mb-1">중소기업용 AWS 보안 이벤트 모니터링·알림 서비스</h3><span class="pill">진행 중</span></div><div class="subheading mb-3">개인 학습 프로젝트 · AWS 클라우드 실습 프로젝트</div><p class="mb-2">보안 담당자가 따로 없는 소규모 조직을 가정하고, AWS 계정에서 위험한 설정 변경이 생기면 담당자에게 바로 메일로 알려 주는 서비스를 구성하고 있습니다.</p><ul><li>CloudTrail로 계정 활동 로그를 S3에 기록</li><li>Lambda가 로그를 분석해 보안그룹 0.0.0.0/0 개방, S3 퍼블릭 전환, CloudTrail 중지 등을 탐지</li><li>SNS로 담당자에게 이메일 알림 발송</li></ul><div class="tags"><span class="tag">AWS CloudTrail</span><span class="tag">Amazon S3</span><span class="tag">AWS Lambda</span><span class="tag">Amazon SNS</span></div></div>
+<div class="project-card"><div class="d-flex flex-column flex-md-row justify-content-between align-items-md-start mb-1"><h3 class="mb-1">GitHub Pages 개인 포트폴리오 구축</h3><span class="pill">운영 중</span></div><div class="subheading mb-3">개인 학습 프로젝트 · Github 포트폴리오</div><p class="mb-2">Start Bootstrap Resume 템플릿을 기반으로, 지금 보고 계신 포트폴리오 사이트를 직접 수정해 GitHub Pages로 배포했습니다.</p><ul><li>템플릿을 한국어로 바꾸고 이력서를 기준으로 경력·기술·자격증 내용을 정리</li><li>다른 포트폴리오와 차별화하기 위해 색상, 글꼴, 카드형 레이아웃, 프로필 아이콘을 직접 디자인(css/custom.css)</li><li>Git으로 변경 이력을 관리하고 커밋 메시지 규칙(Docs/Update)을 적용</li></ul><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git</span><span class="tag">GitHub Pages</span></div><div class="links"><a href="https://scu-chanheeson.github.io" target="_blank" rel="noopener"><i class="fas fa-globe"></i> 사이트</a><a href="https://github.com/scu-chanheeson/scu-chanheeson.github.io" target="_blank" rel="noopener"><i class="fab fa-github"></i> 저장소</a></div></div>
+</div>
+</section>
             <hr class="m-0" />
             <!-- Certifications-->
             <section class="resume-section" id="certifications">

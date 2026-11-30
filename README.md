@@ -20,8 +20,9 @@ GitHub Pages로 만든 개인 포트폴리오입니다. IT 직무 경험과 빅�
 ```
 ├── index.html          # 메인 페이지
 ├── css/styles.css      # 스타일시트
+├── css/custom.css      # 디자인 커스터마이징 (색상·글꼴·카드)
 ├── js/scripts.js       # 메뉴 동작 스크립트
-└── assets/img/         # 프로필 이미지, 파비콘
+└── assets/img/         # 프로필 아이콘(SVG), 파비콘
 ```
 
 ## 사용 템플릿
